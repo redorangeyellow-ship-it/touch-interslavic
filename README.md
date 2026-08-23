@@ -1,0 +1,2 @@
+##interslavic
+keyma .kmn touches
